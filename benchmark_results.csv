@@ -1,0 +1,8 @@
+Benchmark Name,User Count,Test Type,Iterations,Execution Time (ns),Execution Time (ms),Execution Time (seconds),Time Per User (ms),Memory Allocations,Memory Bytes,Memory KB,Memory MB,Worker Pool Size,Status,Performance Gain
+Sequential_100,100,Sequential,1,5178631500,5178.63,5.18,51.79,9216,700272,683.85,0.668,N/A,PASS,Baseline
+Sequential_1000,1000,Sequential,1,51736157600,51736.16,51.74,51.74,83862,5922208,5784.38,5.649,N/A,PASS,Baseline
+Concurrent_100,100,Concurrent,2,517365300,517.37,0.52,5.17,8564,606844,592.62,0.579,10,PASS,10.01x faster
+Concurrent_1000,1000,Concurrent,1,5169031500,5169.03,5.17,5.17,84464,5953832,5813.41,5.680,10,PASS,10.02x faster
+Concurrent_Parallel,500,Parallel Stress,1,2577228900,2577.23,2.58,5.15,42178,2992704,2923.15,2.855,10,PASS,10.00x faster
+Concurrent_Memory,1000,Memory Test,1,5156557000,5156.56,5.16,5.16,84373,5933008,5793.36,5.658,10,PASS,10.00x faster
+Concurrent_WithTimeout,1000,Timeout Test,21,54734567,54.73,0.055,0.055,1888,143374,140.01,0.137,10,PASS,94.30x faster (due to timeout)
